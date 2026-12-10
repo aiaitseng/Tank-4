@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>世界主力戰車圖鑑 — 全球各國現役 MBT 機體資料庫</title>
+    <meta
+      name="description"
+      content="收錄全球 14 個主要軍事國家現役主力戰車（Main Battle Tank）實車攝影、技術藍圖、國旗標誌與多維度武裝規格對比之中文單頁資料庫。"
+    />
+    <meta property="og:title" content="世界主力戰車圖鑑 — 全球各國現役 MBT 機體資料庫" />
+    <meta
+      property="og:description"
+      content="收錄全球 14 個主要軍事國家現役主力戰車實車攝影、技術藍圖、國旗標誌與多維度武裝規格對比。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+    <!-- 三區段頂部導覽列 -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#catalog" class="brand-wordmark" data-nav="catalog">世界主力戰車圖鑑</a>
+
+        <nav class="primary-nav" aria-label="主要導覽">
+          <a href="#catalog" class="nav-link is-active" data-nav="catalog">戰車總覽</a>
+          <a href="#countries" class="nav-link" data-nav="countries">各國索引</a>
+          <a href="#compare" class="nav-link" data-nav="compare">規格對比</a>
+          <a href="#deploy" class="nav-link" data-nav="deploy">GitHub 部署</a>
+        </nav>
+
+        <div class="header-action">
+          <button
+            type="button"
+            class="btn-primary-header"
+            id="header-compare-btn"
+            aria-label="前往戰車規格對比台"
+          >
+            開啟對比台 <span id="header-compare-count" class="tabular-nums"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 行動裝置導覽列 -->
+    <nav class="mobile-nav" aria-label="行動裝置導覽">
+      <a href="#catalog" class="mobile-nav-link is-active" data-nav="catalog">戰車總覽</a>
+      <a href="#countries" class="mobile-nav-link" data-nav="countries">各國索引</a>
+      <a href="#compare" class="mobile-nav-link" data-nav="compare">規格對比</a>
+      <a href="#deploy" class="mobile-nav-link" data-nav="deploy">部署指南</a>
+    </nav>
+
+    <main id="main-content" class="main-container">
+      <!-- 視圖一：戰車總覽 -->
+      <section id="view-catalog" class="spa-view is-active" aria-labelledby="hero-title">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <p class="hero-kicker">裝甲武備技術檔案 · 第三代至現代化主力戰車</p>
+            <h1 id="hero-title" class="hero-title">全球現役主力戰車機體與武備資料庫</h1>
+            <p class="hero-lead">
+              完整彙整美洲、歐洲、亞洲與中東 14 個主要國家之主力戰車（MBT）實車影像、側面技術線圖、主砲火力配置、複合裝甲與主動防禦系統，支援跨國機體並列比對。
+            </p>
+            <div class="hero-actions">
+              <a href="#tank-grid-section" class="btn-solid" id="hero-browse-btn">探索戰車名錄</a>
+              <a href="#countries" class="btn-outline" data-nav="countries">依國家檢索</a>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <div class="hero-image-frame">
+              <img
+                src="./src/assets/images/tank_m1a2_abrams_1796917584946.jpg"
+                alt="美國陸軍 M1A2 SEPv3 艾布蘭主力戰車在沙漠試車場行駛"
+                referrerpolicy="no-referrer"
+                class="hero-img"
+                data-tank-id="m1a2-sepv3"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              <span>圖版 01 — 美國 M1A2 SEPv3 艾布蘭（Abrams）主力戰車沙漠行進測評影像</span>
+              <button type="button" class="text-link-btn" data-open-tank="m1a2-sepv3">檢視完整檔案</button>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 關鍵技術統計橫幅 -->
+        <div class="kpi-strip" aria-label="資料庫統計摘要">
+          <div class="kpi-item">
+            <span class="kpi-value tabular-nums">14 國</span>
+            <span class="kpi-label">全球主要裝甲研發國</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value tabular-nums">120–125 mm</span>
+            <span class="kpi-label">主流滑膛與線膛主砲口徑</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value tabular-nums">44–68.5 噸</span>
+            <span class="kpi-label">作戰全重級距跨度</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value tabular-nums">1,000–1,500 hp</span>
+            <span class="kpi-label">燃氣渦輪與柴油動力核心</span>
+          </div>
+        </div>
+
+        <!-- 篩選與搜尋工具列 -->
+        <section id="tank-grid-section" class="catalog-section" aria-label="戰車目錄篩選與列表">
+          <div class="toolbar-wrap">
+            <div class="toolbar-top">
+              <div class="search-box">
+                <label for="search-input" class="sr-only">搜尋戰車型號、國家或主砲</label>
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7.5" />
+                  <path d="M20 20l-4.2-4.2" stroke-linecap="round" />
+                </svg>
+                <input
+                  type="search"
+                  id="search-input"
+                  class="search-input"
+                  placeholder="搜尋機體名稱、國家、主砲（如：豹2、T-90M、125mm、主動防禦）"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="toolbar-controls">
+                <label class="select-group">
+                  <span class="select-label">排序</span>
+                  <select id="sort-select" class="control-select">
+                    <option value="default">預設典藏順序</option>
+                    <option value="year-desc">服役年份（新到舊）</option>
+                    <option value="weight-desc">作戰全重（重到輕）</option>
+                    <option value="speed-desc">公路極速（快到慢）</option>
+                    <option value="power-desc">發動機馬力（高到低）</option>
+                  </select>
+                </label>
+
+                <button
+                  type="button"
+                  id="theme-toggle-btn"
+                  class="btn-outline btn-compact"
+                  aria-pressed="false"
+                >
+                  切換夜間藍圖
+                </button>
+              </div>
+            </div>
+
+            <div class="toolbar-filters">
+              <div class="segmented-group" role="tablist" aria-label="依地理區域篩選" id="region-filter-bar">
+                <button type="button" class="seg-btn is-active" data-region="all">全部地區</button>
+                <button type="button" class="seg-btn" data-region="美洲">美洲</button>
+                <button type="button" class="seg-btn" data-region="歐洲">歐洲</button>
+                <button type="button" class="seg-btn" data-region="亞洲">亞洲</button>
+                <button type="button" class="seg-btn" data-region="中東">中東</button>
+              </div>
+
+              <div class="segmented-group" role="tablist" aria-label="依技術世代篩選" id="gen-filter-bar">
+                <button type="button" class="seg-btn is-active" data-gen="all">全部世代</button>
+                <button type="button" class="seg-btn" data-gen="第三代半">第三代半</button>
+                <button type="button" class="seg-btn" data-gen="第三代">第三代</button>
+              </div>
+
+              <div class="result-counter tabular-nums" id="result-counter">
+                顯示 14 / 14 款主力戰車
+              </div>
+            </div>
+          </div>
+
+          <div id="tank-grid" class="tank-grid" aria-live="polite"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <p class="empty-title">找不到符合條件的主力戰車</p>
+            <p class="empty-desc">請嘗試清除搜尋關鍵字或切換地區、世代篩選條件。</p>
+            <button type="button" id="reset-filters-btn" class="btn-solid">重設全部篩選</button>
+          </div>
+        </section>
+      </section>
+
+      <!-- 視圖二：各國索引 -->
+      <section id="view-countries" class="spa-view" aria-labelledby="countries-title" hidden>
+        <div class="section-header">
+          <p class="section-kicker">國家裝甲力量索引</p>
+          <h2 id="countries-title" class="section-title">全球各國國旗與主力戰車編制</h2>
+          <p class="section-lead">
+            依照地理區域彙整各國主力戰車研發路線與裝甲作戰思想，點擊任意國家卡片可直接查閱該國機體技術檔案。
+          </p>
+        </div>
+
+        <div id="countries-container" class="countries-container"></div>
+      </section>
+
+      <!-- 視圖三：規格對比台 -->
+      <section id="view-compare" class="spa-view" aria-labelledby="compare-title" hidden>
+        <div class="section-header">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">跨國機體並列評估</p>
+              <h2 id="compare-title" class="section-title">主力戰車技術規格對比台</h2>
+              <p class="section-lead">
+                最多可同時挑選 3 款主力戰車，針對作戰全重、主砲火控、動力系統、防禦裝甲與機動航程進行並列查核。
+              </p>
+            </div>
+            <div class="compare-presets">
+              <button type="button" class="btn-outline btn-compact" data-preset="nato-east">美俄德三強對比</button>
+              <button type="button" class="btn-outline btn-compact" data-preset="east-asia">東亞現代戰車對比</button>
+              <button type="button" class="btn-outline btn-compact" id="clear-compare-btn">清空對比欄</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="compare-selector-bar" id="compare-selector-bar"></div>
+        <div id="compare-board" class="compare-board"></div>
+      </section>
+
+      <!-- 視圖四：GitHub Pages 部署指南 -->
+      <section id="view-deploy" class="spa-view" aria-labelledby="deploy-title" hidden>
+        <div class="section-header">
+          <p class="section-kicker">靜態網站發布說明</p>
+          <h2 id="deploy-title" class="section-title">GitHub Pages（Deploy from a branch）部署指南</h2>
+          <p class="section-lead">
+            本專案完全採用原生 HTML5、CSS3 與 JavaScript（ES Modules）撰寫，不含任何 TypeScript 語法或前端編譯依賴，所有資源路徑皆已採用相對路徑，可直接透過 GitHub Branch 原生託管上線。
+          </p>
+        </div>
+
+        <div class="deploy-grid">
+          <article class="deploy-card">
+            <h3 class="deploy-step-title">01. 確認專案檔案結構</h3>
+            <p class="deploy-text">
+              將完整專案資料夾推送至您的 GitHub 儲存庫（Repository）預設分支（例如 <code>main</code>）。請確保根目錄包含以下檔案與資料夾：
+            </p>
+            <pre class="code-block"><code>.
+├── index.html          # 單頁應用程式主入口
+├── css/
+│   └── style.css       # 全局樣式與夜間藍圖主題
+├── js/
+│   ├── app.js          # 路由、篩選、對比與視窗邏輯
+│   ├── tanks-data.js   # 14 國主力戰車中文資料庫
+│   ├── flags.js        # 各國向量國旗繪製模組
+│   └── blueprints.js   # 戰車側面技術藍圖 SVG 繪製模組
+└── src/assets/images/  # 實車攝影圖檔（相對路徑引用）</code></pre>
+          </article>
+
+          <article class="deploy-card">
+            <h3 class="deploy-step-title">02. 設定 GitHub Pages 分支發布</h3>
+            <ol class="deploy-list">
+              <li>前往 GitHub 儲存庫頁面，點選上方導覽列的 <strong>Settings</strong>。</li>
+              <li>在左側選單的「Code and automation」區塊中點選 <strong>Pages</strong>。</li>
+              <li>於 <strong>Build and deployment → Source</strong> 下拉選單選擇 <strong>Deploy from a branch</strong>。</li>
+              <li>於 <strong>Branch</strong> 選擇 <code>main</code>（或您推送的分支），資料夾選擇 <code>/ (root)</code>，最後點擊 <strong>Save</strong>。</li>
+              <li>等待約 1–2 分鐘，頁面頂端即會顯示發布完成的網址（<code>https://您的帳號.github.io/儲存庫名稱/</code>）。</li>
+            </ol>
+          </article>
+
+          <article class="deploy-card deploy-card-wide">
+            <h3 class="deploy-step-title">03. 關於子路徑與離線執行相容性</h3>
+            <p class="deploy-text">
+              由於 GitHub Pages 專案網站通常位於 <code>/repository-name/</code> 子路徑下，本系統內所有樣式、腳本與戰車圖片皆使用 <code>./</code> 相對路徑載入，且各國國旗與技術藍圖皆以原生內嵌 SVG 繪製，不依賴外部圖床或第三方 API，可確保在 GitHub Pages 環境下零破圖穩定運作。
+            </p>
+            <p class="deploy-text">
+              若您要在本地電腦進行預覽測試，請注意 ES Modules（<code>&lt;script type="module"&gt;</code>）需透過本機 HTTP 伺服器開啟（例如 <code>npx serve .</code> 或 VS Code Live Server），避免直接以 <code>file://</code> 協定開啟導致瀏覽器阻擋模組載入。
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- 浮動對比提示列（當有選擇對比戰車且不在對比頁面時顯示） -->
+    <aside id="compare-tray" class="compare-tray" hidden aria-label="規格對比暫存列">
+      <div class="compare-tray-inner">
+        <div class="compare-tray-items" id="compare-tray-items"></div>
+        <div class="compare-tray-actions">
+          <button type="button" class="btn-outline btn-compact" id="tray-clear-btn">清空</button>
+          <button type="button" class="btn-solid btn-compact" id="tray-open-btn">進入規格對比</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 戰車機體詳細檔案彈窗 -->
+    <div
+      id="tank-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-tank-title"
+      hidden
+    >
+      <div class="modal-panel" id="modal-panel">
+        <div class="modal-header">
+          <div class="modal-country-line" id="modal-country-line"></div>
+          <div class="modal-header-actions">
+            <button type="button" class="btn-outline btn-compact" id="modal-prev-btn" aria-label="上一輛戰車">上一輛</button>
+            <button type="button" class="btn-outline btn-compact" id="modal-next-btn" aria-label="下一輛戰車">下一輛</button>
+            <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="關閉檔案視窗">
+              關閉
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">世界主力戰車圖鑑 · 全球裝甲車輛技術典藏資料庫（純 HTML / CSS / JavaScript 單頁應用）</p>
+        <div class="footer-links">
+          <a href="#catalog" data-nav="catalog">戰車總覽</a>
+          <a href="#countries" data-nav="countries">各國索引</a>
+          <a href="#compare" data-nav="compare">規格對比</a>
+          <a href="#deploy" data-nav="deploy">GitHub 部署指南</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
