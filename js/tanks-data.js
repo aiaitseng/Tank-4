@@ -438,8 +438,8 @@ export const TANKS_DATA = [
     rangeKm: 550,
     roadWheels: 7,
     silhouetteType: "challenger",
-    photo: "",
-    photoCaption: "Ariete C2 側面技術線圖",
+    photo: "./assets/aistudio/Italian_Army_-_two_Ariete_main_battle_tanks_2862804a.jpg",
+    photoCaption: "義大利陸軍 C1 Ariete 公羊主力戰車雙車演習實攝",
     doctrine: "適應義大利半島山地公路與北約聯合快速反應部署的中重型裝甲主力。",
     summary:
       "義大利陸軍透過 C2（AMV）延壽升級案讓 C1 公羊主力戰車重獲新生：將原 1,270 匹馬力 V12 引擎擴缸增壓至 1,500 匹馬力、加寬履帶降低接地壓力，並以全電動砲塔驅動取代舊式液壓系統，換裝全新數位火控電腦與三代熱像儀。"
